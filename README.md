@@ -61,7 +61,7 @@ Demonstrates a mobile/user-facing interface prototype and workflow design for in
 
 - User interface screens: [`User_Page1.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/User_Page1.png) | [`User_Page2.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/User_Page2.png) | [`User_Page3.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/User_Page3.png) — Mobile prototype UI screens.
 - Build & logic views: [`Code_Page1.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Code_Page1.png) | [`Code_Page2.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Code_Page2.png) | [`Code_Page3.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Code_Page3.png) — Underlying build/logic/code views supporting the prototype.
-- [`Lab 3 Reflection_And_Consulting (1).pdf`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Lab3_Reflection_And_Consulting%20(1).pdf) — Reflection and consulting notes connecting the UX prototype to WOC's operational needs.
+- [`Lab 3 Reflection_And_Consulting (1).pdf`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Lab 3 Reflection_And_Consulting%20(1).pdf) — Reflection and consulting notes connecting the UX prototype to WOC's operational needs.
 
 ### 3. Process & Web Application Prototype - milestone-03 (`lab7-web-app/`)
 
