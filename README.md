@@ -53,22 +53,22 @@ Analyzes rental and repair operations data ([`woc_track_a_rentals.csv`](IS3060%2
 
 - [`Part2_WOC_Dashboard.twbx`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableau/Part2_WOC_Dashboard.twbx) — Tableau workbook containing WOC rental/operations visualizations.
 - [`Tableu Reflection & Memo.docx`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableau/Tableu%20Reflection%20%26%20Memo.docx) — Consulting memo and analytical reflection on findings from the WOC dataset.
-- Dashboard & worksheet screenshots: [`Tableu1.png`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableau/Tableu1.png) | [`Tableu2.png`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableau/Tableu2.png) | [`Tableu3.png`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableau/Tableu3.png) | [`Tableu4.png`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableau/Tableu4.png) | [`Tableu5.png`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableau/Tableu5.png) — Exported visuals illustrating key metrics and findings.
+- **Dashboard & worksheet screenshots:** [`Tableu1.png`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableau/Tableu1.png), [`Tableu2.png`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableau/Tableu2.png), [`Tableu3.png`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableau/Tableu3.png), [`Tableu4.png`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableau/Tableu4.png), [`Tableu5.png`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableau/Tableu5.png) — Exported visuals illustrating key metrics and findings.
 
 ### 2. User Experience Prototype - milestone-02 (`Lab3-mobile-app/`)
 
 Demonstrates a mobile/user-facing interface prototype and workflow design for interacting with equipment/rental processes. *(Browse folder: [`Lab3-mobile-app/`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/))*
 
-- User interface screens: [`User_Page1.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/User_Page1.png) | [`User_Page2.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/User_Page2.png) | [`User_Page3.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/User_Page3.png) — Mobile prototype UI screens.
-- Build & logic views: [`Code_Page1.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Code_Page1.png) | [`Code_Page2.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Code_Page2.png) | [`Code_Page3.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Code_Page3.png) — Underlying build/logic/code views supporting the prototype.
+- **User interface screens:** [`User_Page1.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/User_Page1.png), [`User_Page2.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/User_Page2.png), [`User_Page3.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/User_Page3.png) — Mobile prototype UI screens.
+- **Build & logic views:** [`Code_Page1.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Code_Page1.png), [`Code_Page2.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Code_Page2.png), [`Code_Page3.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Code_Page3.png) — Underlying build/logic/code views supporting the prototype.
 - [`Lab 3 Reflection_Consulting.pdf`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Lab%203%20Reflection_Consulting.pdf) — Reflection and consulting notes connecting the UX prototype to WOC's operational needs.
 
 ### 3. Process & Web Application Prototype - milestone-03 (`lab7-web-app/`)
 
 Iterates on a web-based prototype across multiple versions to support a more unified digital workflow. *(Browse folder: [`lab7-web-app/`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/))*
 
-- Iterative prototype versions: [`index_v1.html`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/index_v1.html) | [`index_v2.html`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/index_v2.html) | [`index_v3.html`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/index_v3.html) — Iterative versions of the web application prototype.
-- Web prototype screenshots: [`web_screenshot_1.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_1.png) | [`web_screenshot_2.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_2.png) | [`web_screenshot_3.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_3.png) | [`web_screenshot_4.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_4.png) — Capturing the web prototype interface and features.
+- **Iterative prototype versions:** [`index_v1.html`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/index_v1.html), [`index_v2.html`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/index_v2.html), [`index_v3.html`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/index_v3.html) — Iterative versions of the web application prototype.
+- **Web prototype screenshots:** [`web_screenshot_1.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_1.png), [`web_screenshot_2.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_2.png), [`web_screenshot_3.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_3.png), [`web_screenshot_4.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_4.png) — Capturing the web prototype interface and features.
 - [`Lab7_Web_Evidence.pdf`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/Lab7_Web_Evidence.pdf) — Documentation/evidence summarizing the web prototype build and functionality.
 
 ### 4. AI-Enabled Customer Engagement Prototype - milestone-04 (`lab8-ai-social-media-assistant/`)
@@ -83,8 +83,8 @@ Evaluates AI models, external/outsourced options, and strategic/executive consid
 
 - [`Lab_10_Decathlon_AI_Executive_Proposal (1).docx`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/Lab_10_Decathlon_AI_Executive_Proposal%20(1).docx) — Executive proposal document evaluating AI/outsourcing options and recommendations.
 - [`Teach_Machine_AI_model.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/Teach_Machine_AI_model.png) — Teachable Machine AI model setup/training visual evidence.
-- Model evaluation screenshots: [`AI_model_Test_01.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/AI_model_Test_01.png) | [`AI_model_Test_02.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/AI_model_Test_02.png) — Test results and evaluation screenshots for the AI model.
-- Outsourcing candidate screenshots: [`outsource_candidate_01.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/outsource_candidate_01.png) | [`outsource_candidate_02.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/outsource_candidate_02.png) | [`outsource_candidate_03.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/outsource_candidate_03.png) — Candidate evaluation screenshots/evidence for outsourcing/solution options.
+- **Model evaluation screenshots:** [`AI_model_Test_01.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/AI_model_Test_01.png), [`AI_model_Test_02.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/AI_model_Test_02.png) — Test results and evaluation screenshots for the AI model.
+- **Outsourcing candidate screenshots:** [`outsource_candidate_01.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/outsource_candidate_01.png), [`outsource_candidate_02.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/outsource_candidate_02.png), [`outsource_candidate_03.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/outsource_candidate_03.png) — Candidate evaluation screenshots/evidence for outsourcing/solution options.
 
 ### Final Consulting Recommendation
 
