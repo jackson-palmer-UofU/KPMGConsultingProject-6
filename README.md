@@ -61,7 +61,7 @@ All artifacts are organized under `IS3060 - KPMG - TrackA/`:
 
 
 
-### 1. Business Intelligence & Problem Definition - milestone-01 (`lab2-tableu/`)
+### 1. Business Intelligence & Problem Definition - milestone-01 (`lab2-tableau/`)
 
 Analyzes rental and repair operations data (`woc_track_a_rentals.csv`) to identify operational bottlenecks, inventory/repair visibility gaps, and utilization patterns.
 
