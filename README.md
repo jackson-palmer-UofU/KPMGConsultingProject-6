@@ -57,7 +57,7 @@ Analyzes rental and repair operations data ([`woc_track_a_rentals.csv`](IS3060%2
 Demonstrates a mobile/user-facing interface prototype and workflow design for interacting with equipment/rental processes. *(Browse folder: [`Lab3-mobile-app/`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/))*
 - User interface screens: [`User_Page1.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/User_Page1.png) | [`User_Page2.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/User_Page2.png) | [`User_Page3.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/User_Page3.png) — Mobile prototype UI screens.
 - Build & logic views: [`Code_Page1.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Code_Page1.png) | [`Code_Page2.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Code_Page2.png) | [`Code_Page3.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Code_Page3.png) — Underlying build/logic/code views supporting the prototype.
-- [`Lab 3 Reflection ^0 Consulting (1).pdf`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Lab%203%20Reflection%20%5E0%20Consulting%20(1).pdf) — Reflection and consulting notes connecting the UX prototype to WOC's operational needs.
+- [`Lab 3 Reflection And Consulting (1).pdf`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Lab%203%20Reflection%20%5E0%20Consulting%20(1).pdf) — Reflection and consulting notes connecting the UX prototype to WOC's operational needs.
 
 ### 3. Process & Web Application Prototype - milestone-03 (`lab7-web-app/`)
 Iterates on a web-based prototype across multiple versions to support a more unified digital workflow. *(Browse folder: [`lab7-web-app/`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/))*
