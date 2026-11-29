@@ -70,6 +70,7 @@ Iterates on a web-based prototype across multiple versions to support a more uni
 - Iterative prototype versions: [`index_v1.html.html`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/index_v1.html.html) | [`index_v2.html.html`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/index_v2.html.html) | [`index_v3.html.html`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/index_v3.html.html) — Iterative versions of the web application prototype.
 - Web prototype screenshots: [`web_screenshot_1.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_1.png) | [`web_screenshot_2.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_2.png) | [`web_screenshot_3.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_3.png) | [`web_screenshot_4.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_4.png) — Capturing the web prototype interface and features.
 - [`Lab7_Web_Evidence.pdf`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/Lab7_Web_Evidence.pdf) — Documentation/evidence summarizing the web prototype build and functionality.
+-[`Lab 3 Reflection_Consulting.pdf`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Lab%203%20Reflection_Consulting.pdf) — Reflection and consulting notes connecting the UX prototype to WOC's operational needs.
 
 ### 4. AI-Enabled Customer Engagement Prototype - milestone-04 (`lab8-ai-social-media-assistant/`)
 
