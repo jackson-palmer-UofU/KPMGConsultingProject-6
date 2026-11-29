@@ -48,7 +48,7 @@ Wasatch Outfitters Collective (WOC) is a growing outdoor recreation and retail b
 All artifacts are organized under [`IS3060 - KPMG - TrackA/`](IS3060%20-%20KPMG%20-%20TrackA/):
 
 ### 1. Business Intelligence & Problem Definition - milestone-01 (`lab2-tableu/`)
-Analyzes rental and repair operations data ([`woc_track_a_rentals.csv`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableu/woc_track_a_rentals.csv)) to identify operational bottlenecks, inventory/repair visibility gaps, and utilization patterns. *(Browse folder: [`lab2-tableu/`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableu/))*
+Analyzes rental and repair operations data ([`woc_track_a_rentals.csv`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableu/woc_track_a_rentals.csv)) to identify operational bottlenecks, inventory/repair visibility gaps, and utilization patterns. *(Browse folder: [`lab2-tableu`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableu/))*
 - [`Part2_WOC_Dashboard.twbx`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableu/Part2_WOC_Dashboard.twbx) — Tableau workbook containing WOC rental/operations visualizations.
 - [`Tableu Reflection & Memo.docx`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableu/Tableu%20Reflection%20%26%20Memo.docx) — Consulting memo and analytical reflection on findings from the WOC dataset.
 - Dashboard & worksheet screenshots: [`Tableu1.png`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableu/Tableu1.png) | [`Tableu2.png`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableu/Tableu2.png) | [`Tableu3.png`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableu/Tableu3.png) | [`Tableu4.png`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableu/Tableu4.png) | [`Tableu5.png`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableu/Tableu5.png) — Exported visuals illustrating key metrics and findings.
