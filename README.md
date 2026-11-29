@@ -13,7 +13,7 @@
   - [3. Process & Web Application Prototype (Milestone 03)](#3-process--web-application-prototype---milestone-03-lab7-web-app)
   - [4. AI-Enabled Customer Engagement Prototype (Milestone 04)](#4-ai-enabled-customer-engagement-prototype---milestone-04-lab8-ai-social-media-assistant)
   - [5. AI Opportunity Evaluation & Outsourcing (Milestone 05)](#5-ai-opportunity-evaluation--outsourcing---milestone-05-lab10-ai-outsourcing)
-  - [Final Consulting Recommendation](#final-consulting-recommendation-woc_tracka_final_recommendationpdf)
+  - [Final Consulting Recommendation](#final-consulting-recommendation)
 - [Deliverable Notes](#deliverable-notes)
 
 ---
@@ -61,16 +61,15 @@ Demonstrates a mobile/user-facing interface prototype and workflow design for in
 
 - User interface screens: [`User_Page1.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/User_Page1.png) | [`User_Page2.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/User_Page2.png) | [`User_Page3.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/User_Page3.png) — Mobile prototype UI screens.
 - Build & logic views: [`Code_Page1.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Code_Page1.png) | [`Code_Page2.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Code_Page2.png) | [`Code_Page3.png`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Code_Page3.png) — Underlying build/logic/code views supporting the prototype.
-[`Lab 3 Reflection_And_Consulting (1).pdf`](Lab3-mobile-app/Lab%203%20Reflection_And_Consulting%20(1).pdf) — Reflection and consulting notes connecting the UX prototype to WOC's operational needs.
+- [`Lab 3 Reflection_Consulting.pdf`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Lab%203%20Reflection_Consulting.pdf) — Reflection and consulting notes connecting the UX prototype to WOC's operational needs.
 
 ### 3. Process & Web Application Prototype - milestone-03 (`lab7-web-app/`)
 
 Iterates on a web-based prototype across multiple versions to support a more unified digital workflow. *(Browse folder: [`lab7-web-app/`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/))*
 
-- Iterative prototype versions: [`index_v1.html.html`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/index_v1.html.html) | [`index_v2.html.html`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/index_v2.html.html) | [`index_v3.html.html`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/index_v3.html.html) — Iterative versions of the web application prototype.
+- Iterative prototype versions: [`index_v1.html`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/index_v1.html) | [`index_v2.html`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/index_v2.html) | [`index_v3.html`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/index_v3.html) — Iterative versions of the web application prototype.
 - Web prototype screenshots: [`web_screenshot_1.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_1.png) | [`web_screenshot_2.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_2.png) | [`web_screenshot_3.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_3.png) | [`web_screenshot_4.png`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/web_screenshot_4.png) — Capturing the web prototype interface and features.
 - [`Lab7_Web_Evidence.pdf`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/Lab7_Web_Evidence.pdf) — Documentation/evidence summarizing the web prototype build and functionality.
--[`Lab 3 Reflection_Consulting.pdf`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/Lab%203%20Reflection_Consulting.pdf) — Reflection and consulting notes connecting the UX prototype to WOC's operational needs.
 
 ### 4. AI-Enabled Customer Engagement Prototype - milestone-04 (`lab8-ai-social-media-assistant/`)
 
@@ -87,11 +86,18 @@ Evaluates AI models, external/outsourced options, and strategic/executive consid
 - Model evaluation screenshots: [`AI_model_Test_01.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/AI_model_Test_01.png) | [`AI_model_Test_02.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/AI_model_Test_02.png) — Test results and evaluation screenshots for the AI model.
 - Outsourcing candidate screenshots: [`outsource_candidate_01.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/outsource_candidate_01.png) | [`outsource_candidate_02.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/outsource_candidate_02.png) | [`outsource_candidate_03.png`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/outsource_candidate_03.png) — Candidate evaluation screenshots/evidence for outsourcing/solution options.
 
-### Final Consulting Recommendation (`WOC_TrackA_Final_Recommendation.pdf`)
+### Final Consulting Recommendation
 
-- **File Link:** [`WOC_TrackA_Final_Recommendation.pdf`](IS3060%20-%20KPMG%20-%20TrackA/WOC_TrackA_Final_Recommendation.pdf)
+- **File Link:** [`WOC Track A Final Consulting Recommendation.pdf`](IS3060%20-%20KPMG%20-%20TrackA/WOC%20Track%20A%20Final%20Consulting%20Recommendation.pdf)
 - **File Description:** Executive consulting brief synthesizing our team's end-to-end Track A (Digital Transformation) solution for Wasatch Outfitters Collective. It connects our semester dependency chain—from multi-store Tableau utilization analysis ([`lab2-tableau`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableau/)) and interactive rental/repair prototypes ([`Lab3-mobile-app`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/), [`lab7-web-app`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/)) to AI support evaluation ([`lab8`](IS3060%20-%20KPMG%20-%20TrackA/lab8-ai-social-media-assistant/), [`lab10`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/))—into a practical, three-phase **6–12 month implementation roadmap**.
 - **Summary of Recommendation:**
   - **Phase 1 (Months 1–3) — Centralized Rental & Repair Hub:** Consolidate Downtown SLC, Sandy, and Park City onto a single cloud rental and repair platform with automated repair status locks to eliminate double-bookings and damaged-gear checkouts.
   - **Phase 2 (Months 4–6) — Real-Time Managerial BI:** Connect unified operational data into standardized Tableau dashboards for cross-store inventory visibility, utilization tracking, and repair turnaround monitoring.
   - **Phase 3 (Months 7–12) — AI Support Triage & Access Governance:** Roll out human-supervised AI assistance for routine customer inquiries alongside Role-Based Access Control (RBAC) and automated seasonal employee offboarding.
+
+---
+
+## Deliverable Notes
+
+- **Audit Trail:** Artifacts are maintained progressively in this repository to support our final consulting recommendation.
+- **Executive Presentation:** A 10-minute (~10–12 slide) narrated presentation drawing directly from the committed lab artifacts above, including prototype walkthroughs and a practical 6–12 month rollout/change management plan for WOC.
