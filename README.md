@@ -76,7 +76,7 @@ Demonstrates a mobile/user-facing interface prototype and workflow design for in
 
 `User_Page1.png` through `User_Page3.png` — User interface screens from the mobile prototype.
 `Code_Page1.png` through `Code_Page3.png` — Underlying build/logic/code views supporting the prototype.
-`Lab 3 Reflection ^0 Consulting (1).pdf` — Reflection and consulting notes connecting the UX prototype to WOC's operational needs.
+`Lab 3 Reflection And Consulting (1).pdf` — Reflection and consulting notes connecting the UX prototype to WOC's operational needs.
 
 
 ### 3. Process & Web Application Prototype - milestone-03 (`lab7-web-app/`)
