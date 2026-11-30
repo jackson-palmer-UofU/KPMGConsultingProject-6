@@ -33,71 +33,35 @@ Together, we examine WOC's disconnected rental spreadsheets, unlinked repair log
 
 ## Executive Problem Statement
 
-Wasatch Outfitters Collective (WOC) is a growing outdoor recreation and retail business operating three store locations (**Downtown SLC**, **Sandy**, and **Park City**) with offerings spanning retail gear sales, equipment rentals, repair services, guided outdoor experiences, and corporate team events. As demand has grown, WOC's internal operational workflows have remained fragmented:
+Wasatch Outfitters Collective (WOC) is a growing outdoor recreation and retail business operating across **Downtown SLC, Sandy, and Park City**. Its fragmented information systems have created several operational challenges:
 
-- **Disconnected Rental Tracking:** Each store manages rentals in separate Google Sheets, forcing staff to manually check availability across locations and call other stores to confirm inventory.
-- **Unlinked Repair Workflows:** Repair activities are tracked separately using paper tags and a standalone repair log, creating conflicting status records and risking damaged gear being reserved or rented out.
-- **Limited Managerial Visibility:** Managers lack unified, real-time visibility into utilization, repair bottlenecks, and cross-location inventory to support purchasing, maintenance scheduling, and customer service.
+- **Disconnected Rental Tracking:** Separate spreadsheets contribute to reservation conflicts and limited cross-store inventory visibility.
+- **Unlinked Repair Workflows:** Manual repair tracking creates inconsistent equipment records and risks damaged gear being rented out.
+- **Limited Managerial Visibility:** Disconnected data restricts timely reporting, inventory coordination, and operational decision-making.
 
-**Consulting Objective:** Recommend and prototype a practical, affordable, and staged digital transformation (6–12 month horizon) tailored to a mid-sized organization with limited IT staff—integrating people, processes, and technology across store associates, repair technicians, store managers, and customers.
+**Consulting Objective:** Recommend a practical, affordable digital transformation that improves operational efficiency while accounting for WOC's limited IT resources and a 6–12 month implementation horizon.
 
 ### Consulting Question
 
 How should WOC redesign fragmented workflows and select a practical digital solution to improve operations?
 
-Our recommendation focuses on process improvement, technology evaluation, systems integration, and staged implementation while accounting for WOC's limited IT resources.
+### Data-Driven Findings
 
-## Data-Driven Findings
+Our Tableau analysis identified a concentration of double-booking errors at Sandy and increased damaged equipment rental incidents during the spring months. These findings suggest weaknesses in inventory scheduling, information sharing, and pre-rental equipment verification.
 
-The Tableau analysis identifies several operational weaknesses across WOC's three store locations.
+## Strategic Recommendation
 
-- Double-booking errors are heavily concentrated at the Sandy location.
-- Backpacks and skis are prominent categories affected by double-booking.
-- Damaged equipment rental incidents increase during the spring months.
-- Operational errors appear to be concentrated in specific locations and equipment categories.
-
-These findings suggest that localized inventory scheduling bottlenecks, fragmented information sharing, and inadequate pre-rental quality checks may be contributing to operational errors rather than insufficient overall fleet capacity alone.
-
-The results support the following digital interventions:
+We recommend a configurable, cloud-based Rental & Repair Hub that integrates:
 
 - Centralized inventory and reservation tracking.
-- Automated reservation conflict detection.
-- Equipment locking rules that prevent damaged or unavailable gear from being reserved.
-- Standardized pre-checkout equipment verification.
-- Integrated rental and repair status management.
-
-Sandy should be considered as the initial pilot location before expanding the system across all three stores.
-
-## Technology Solution Evaluation
-
-Three potential approaches can be considered to address WOC's fragmented operational workflows.
-
-| Solution | Advantages | Limitations |
-| --- | --- | --- |
-| Enhanced spreadsheet system | Low initial cost and familiar tools | Limited integration, automation, and centralized visibility |
-| Configurable cloud-based platform | Centralized data, scalability, automated controls, and faster implementation | Subscription costs, data migration, and vendor dependency |
-| Custom-built information system | Greater customization and workflow flexibility | Higher development costs, longer implementation, and ongoing maintenance |
-
-### Recommended Solution
-
-A configurable cloud-based rental and repair management platform is recommended because it balances operational functionality, implementation speed, affordability, and scalability.
-
-Vendor selection should consider integration capabilities, mobile accessibility, security controls, total cost of ownership, reporting functionality, and ongoing technical support.
-
-## Proposed Information System Design
-
-The recommended solution connects rental operations, inventory management, repair workflows, and management reporting through a centralized information system.
-
-### Core System Capabilities
-
-- Real-time equipment availability across all three locations.
-- Automated reservation conflict detection.
-- Integrated equipment condition and repair status tracking.
+- Automated reservation conflict detection and equipment status controls.
 - Mobile access for authorized employees.
-- Centralized management dashboards and operational reporting.
+- Tableau dashboards for managerial reporting.
 - Human-supervised AI customer support.
 
-This integrated approach would reduce reliance on disconnected spreadsheets, improve communication between departments, and establish a shared source of reliable operational information.
+Compared with enhanced spreadsheets or custom software development, a configurable cloud platform offers a practical balance of affordability, functionality, scalability, and implementation effort.
+
+This approach supports improved operational reliability, cross-store coordination, and customer service through a staged digital transformation.
 
 ---
 
@@ -149,13 +113,13 @@ Evaluates AI models, external/outsourced options, and strategic/executive consid
 - **File Link:** [`WOC Track A Final Consulting Recommendation.pdf`](IS3060%20-%20KPMG%20-%20TrackA/WOC%20Track%20A%20Final%20Consulting%20Recommendation.pdf)
 - **File Description:** Executive consulting brief synthesizing our team's end-to-end Track A (Digital Transformation) solution for Wasatch Outfitters Collective. It connects our semester dependency chain—from multi-store Tableau utilization analysis ([`lab2-tableau`](IS3060%20-%20KPMG%20-%20TrackA/lab2-tableau/)) and interactive rental/repair prototypes ([`Lab3-mobile-app`](IS3060%20-%20KPMG%20-%20TrackA/Lab3-mobile-app/), [`lab7-web-app`](IS3060%20-%20KPMG%20-%20TrackA/lab7-web-app/)) to AI support evaluation ([`lab8`](IS3060%20-%20KPMG%20-%20TrackA/lab8-ai-social-media-assistant/), [`lab10`](IS3060%20-%20KPMG%20-%20TrackA/lab10-ai-outsourcing/))—into a practical, three-phase **6–12 month implementation roadmap**.
 - **Summary of Recommendation:**
-  - **Phase 1 (Months 1–3) — Centralized Rental & Repair Hub:** Consolidate Downtown SLC, Sandy, and Park City onto a single cloud rental and repair platform with automated repair status locks to eliminate double-bookings and damaged-gear checkouts.
-  - **Phase 2 (Months 4–6) — Real-Time Managerial BI:** Connect unified operational data into standardized Tableau dashboards for cross-store inventory visibility, utilization tracking, and repair turnaround monitoring.
-  - **Phase 3 (Months 7–12) — AI Support Triage & Access Governance:** Roll out human-supervised AI assistance for routine customer inquiries alongside Role-Based Access Control (RBAC) and automated seasonal employee offboarding.
+  - **Phase 1 (Months 1–3) — Foundation:** Centralize rental, inventory, and repair operations through a cloud-based platform with automated equipment status controls.
+  - **Phase 2 (Months 4–6) — Visibility:** Integrate operational data with Tableau dashboards for cross-store reporting and performance monitoring.
+  - **Phase 3 (Months 7–12) — Optimization:** Introduce human-supervised AI customer support, role-based access controls, and automated seasonal employee offboarding.
 
 ---
 
 ## Deliverable Notes
 
-- **Audit Trail:** Artifacts are maintained progressively in this repository to support our final consulting recommendation.
-- **Executive Presentation:** A 10-minute (~10–12 slide) narrated presentation drawing directly from the committed lab artifacts above, including prototype walkthroughs and a practical 6–12 month rollout/change management plan for WOC.
+- **Project Documentation:** Repository artifacts demonstrate the team's analysis, prototype development, and strategic recommendations.
+- **Executive Presentation:** A 10-minute consulting presentation highlighting key findings, prototype demonstrations, and the proposed implementation strategy.
