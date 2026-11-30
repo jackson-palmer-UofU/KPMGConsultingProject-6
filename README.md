@@ -41,6 +41,27 @@ Wasatch Outfitters Collective (WOC) is a growing outdoor recreation and retail b
 
 **Consulting Objective:** Recommend and prototype a practical, affordable, and staged digital transformation (6–12 month horizon) tailored to a mid-sized organization with limited IT staff—integrating people, processes, and technology across store associates, repair technicians, store managers, and customers.
 
+### Consulting Question
+
+How should WOC redesign fragmented workflows and select a practical digital solution to improve operations?
+
+Our recommendation focuses on process improvement, technology evaluation, systems integration, and staged implementation while accounting for WOC's limited IT resources.
+
+## Data-Driven Findings
+
+The Tableau analysis identifies several operational weaknesses across WOC's three store locations.
+
+- Sandy recorded 23 double-booking incidents, compared to 5 each at Downtown SLC and Park City.
+- Sandy accounted for approximately 70% of the 33 double-booking incidents displayed.
+- Backpacks and skis represented 13 of Sandy's 23 double-booking incidents.
+- Rentals involving damaged equipment peaked in April during the observed January–June period.
+
+These findings suggest that operational errors are concentrated in specific locations and equipment categories rather than being driven solely by rental volume.
+
+The results support centralized inventory tracking, automated reservation conflict detection, and integrated repair status management.
+
+Sandy should be considered as the initial pilot location before expanding the system across all three stores.
+
 ---
 
 ## Repository Structure & Lab Artifacts
