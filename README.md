@@ -84,6 +84,21 @@ A configurable cloud-based rental and repair management platform is recommended 
 
 Vendor selection should consider integration capabilities, mobile accessibility, security controls, total cost of ownership, reporting functionality, and ongoing technical support.
 
+## Proposed Information System Design
+
+The recommended solution connects rental operations, inventory management, repair workflows, and management reporting through a centralized information system.
+
+### Core System Capabilities
+
+- Real-time equipment availability across all three locations.
+- Automated reservation conflict detection.
+- Integrated equipment condition and repair status tracking.
+- Mobile access for authorized employees.
+- Centralized management dashboards and operational reporting.
+- Human-supervised AI customer support.
+
+This integrated approach would reduce reliance on disconnected spreadsheets, improve communication between departments, and establish a shared source of reliable operational information.
+
 ---
 
 ## Repository Structure & Lab Artifacts
