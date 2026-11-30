@@ -51,14 +51,20 @@ Our recommendation focuses on process improvement, technology evaluation, system
 
 The Tableau analysis identifies several operational weaknesses across WOC's three store locations.
 
-- Sandy recorded 23 double-booking incidents, compared to 5 each at Downtown SLC and Park City.
-- Sandy accounted for approximately 70% of the 33 double-booking incidents displayed.
-- Backpacks and skis represented 13 of Sandy's 23 double-booking incidents.
-- Rentals involving damaged equipment peaked in April during the observed January–June period.
+- Double-booking errors are heavily concentrated at the Sandy location.
+- Backpacks and skis are prominent categories affected by double-booking.
+- Damaged equipment rental incidents increase during the spring months.
+- Operational errors appear to be concentrated in specific locations and equipment categories.
 
-These findings suggest that operational errors are concentrated in specific locations and equipment categories rather than being driven solely by rental volume.
+These findings suggest that localized inventory scheduling bottlenecks, fragmented information sharing, and inadequate pre-rental quality checks may be contributing to operational errors rather than insufficient overall fleet capacity alone.
 
-The results support centralized inventory tracking, automated reservation conflict detection, and integrated repair status management.
+The results support the following digital interventions:
+
+- Centralized inventory and reservation tracking.
+- Automated reservation conflict detection.
+- Equipment locking rules that prevent damaged or unavailable gear from being reserved.
+- Standardized pre-checkout equipment verification.
+- Integrated rental and repair status management.
 
 Sandy should be considered as the initial pilot location before expanding the system across all three stores.
 
