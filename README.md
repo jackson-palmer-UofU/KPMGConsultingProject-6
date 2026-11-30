@@ -68,6 +68,22 @@ The results support the following digital interventions:
 
 Sandy should be considered as the initial pilot location before expanding the system across all three stores.
 
+## Technology Solution Evaluation
+
+Three potential approaches can be considered to address WOC's fragmented operational workflows.
+
+| Solution | Advantages | Limitations |
+| --- | --- | --- |
+| Enhanced spreadsheet system | Low initial cost and familiar tools | Limited integration, automation, and centralized visibility |
+| Configurable cloud-based platform | Centralized data, scalability, automated controls, and faster implementation | Subscription costs, data migration, and vendor dependency |
+| Custom-built information system | Greater customization and workflow flexibility | Higher development costs, longer implementation, and ongoing maintenance |
+
+### Recommended Solution
+
+A configurable cloud-based rental and repair management platform is recommended because it balances operational functionality, implementation speed, affordability, and scalability.
+
+Vendor selection should consider integration capabilities, mobile accessibility, security controls, total cost of ownership, reporting functionality, and ongoing technical support.
+
 ---
 
 ## Repository Structure & Lab Artifacts
